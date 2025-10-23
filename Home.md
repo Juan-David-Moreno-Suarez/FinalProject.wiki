@@ -9,7 +9,6 @@
   - **SC-002**: El seguimiento del pedido en tiempo real debe actualizarse cada 30 segundos.
   - **SC-003**: La tasa de pedidos completados sin error debe ser ≥ 95%.
 
-**Ejemplo:** "El cliente puede seleccionar el plato deseado y recibir la confirmación en menos de 2 segundos, 95% de las veces."
 
 ---
 
