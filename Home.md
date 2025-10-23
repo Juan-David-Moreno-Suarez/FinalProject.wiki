@@ -1,6 +1,6 @@
 # Yummi App
 
-## 1) Success Criteria (Criterios de Éxito)
+## 1) Success Criteria 
 
 **Objetivo:** La app debe facilitar el proceso de pedido y seguimiento de comida de manera eficiente y sin demoras.
 
@@ -13,7 +13,7 @@
 
 ---
 
-## 2) User Stories (Historias de Usuario)
+## 2) User Stories 
 
 - **Historia 1 (Cliente):**  
   Como cliente, quiero poder seleccionar los platos de un menú interactivo y ver su contenido calórico para tomar decisiones informadas sobre mi comida.
@@ -26,7 +26,7 @@
 
 ---
 
-## 3) Requirements (Requisitos)
+## 3) Requirements 
 
 #### Funcionales:
 - La app debe permitir la selección de platos y sus opciones con imágenes y descripciones.
@@ -40,7 +40,7 @@
 
 ---
 
-## 4) Risks (Riesgos)
+## 4) Risks 
 
 - **Riesgo 1:** Los datos de usuario pueden ser vulnerables si no se implementan buenas prácticas de seguridad.
   - **Mitigación:** Cifrado de comunicaciones, almacenamiento seguro y autenticación de dos factores (2FA).
@@ -50,16 +50,16 @@
 
 ---
 
-## 5) Constraints (Restricciones)
+## 5) Constraints 
 
 - La app debe estar lista para su lanzamiento en 6 meses.
 - El presupuesto está limitado, por lo que las funcionalidades más avanzadas (como el historial de pedidos y estadísticas de clientes) podrían ser implementadas en fases posteriores.
 
 ---
 
-## 6) Client–Server Model (Modelo Cliente-Servidor)
+## 6) Client–Server Model 
 
-La app **Yummi** se comunica con un servidor central para gestionar los pedidos en tiempo real y ofrecer las funciones de IA del chatbot.
+La app Yummi se comunica con un servidor central para gestionar los pedidos en tiempo real y ofrecer las funciones de IA del chatbot.
 
 **Flujo de trabajo:**
 1. **Cliente (app móvil):** El usuario selecciona su comida, ve el contenido calórico y envía el pedido.
